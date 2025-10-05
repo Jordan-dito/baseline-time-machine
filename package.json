@@ -1,0 +1,65 @@
+{
+  "name": "baseline-time-machine",
+  "displayName": "Baseline Time Machine",
+  "description": "Detects web features that are not yet part of Baseline and lets you explore compatibility across years (2023–2025).",
+  "version": "1.0.0",
+  "publisher": "tu-id",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "icon": "icon.png",
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onLanguage:javascript",
+    "onLanguage:typescript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescriptreact",
+    "onCommand:baseline.generateReport",
+    "onCommand:baseline.openTimeMachine",
+    "onCommand:baseline.exportHtmlReport"
+
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "baseline.generateReport",
+        "title": "Baseline: Generate Report"
+      },
+      {
+        "command": "baseline.openTimeMachine",
+        "title": "Baseline: Open Time Machine"
+      },
+      {
+  "command": "baseline.exportHtmlReport",
+  "title": "Baseline: Export HTML Report"
+}
+
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "watch": "tsc -w",
+    "package": "vsce package"
+  },
+  "dependencies": {
+    "web-features": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.2",
+    "@types/vscode": "^1.104.0",
+    "typescript": "^5.9.3",
+    "vsce": "^2.15.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/baseline-time-machine"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/baseline-time-machine/issues"
+  },
+  "homepage": "https://github.com/tu-usuario/baseline-time-machine#readme"
+}
